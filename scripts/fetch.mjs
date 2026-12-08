@@ -103,10 +103,17 @@ async function applyhome() {
 
 // 2) LH 분양임대공고문 (15058530)
 async function lh() {
-  const q = new URLSearchParams({ serviceKey: KEY, PG_SZ: '300', PAGE: '1', PAN_NT_ST_DT: daysAgo(60).replaceAll('-', '.'), CLSG_DT: ymd(new Date(now.getTime() + 120 * 86400e3)).replaceAll('-', '.') });
-  const j = await getJson(`https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?${q}`);
-  const rows = findRows(j, (o) => o && o.PAN_NM);
-  log.push(`LH: ${rows.length}건`);
+  let rows = [];
+  for (let page = 1; page <= 6; page++) {
+    const q = new URLSearchParams({ serviceKey: KEY, PG_SZ: '300', PAGE: String(page), PAN_NT_ST_DT: daysAgo(60).replaceAll('-', '.'), CLSG_DT: ymd(new Date(now.getTime() + 120 * 86400e3)).replaceAll('-', '.') });
+    const r = findRows(await getJson(`https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?${q}`), (o) => o && o.PAN_NM);
+    rows.push(...r);
+    if (r.length < 300) break;
+  }
+  const all = rows.length;
+  // 집 공고만 (토지·상가·어린이집 등 제외)
+  rows = rows.filter((o) => !/토지|상가|어린이집|용지/.test(`${o.UPP_AIS_TP_NM || ''} ${o.AIS_TP_CD_NM || ''}`));
+  log.push(`LH: ${all}건 중 주택 ${rows.length}건`);
   return rows.map((o) => ({
     id: `lh-${pick(o, 'PAN_ID') || o.PAN_NM}`,
     src: 'LH',
@@ -128,12 +135,18 @@ async function lh() {
 // 3) 마이홈포털 공공주택 모집공고 (15108420) — SH·GH·iH 등 지방공사 공고 포함 여부 확인 필요
 async function myhome() {
   const base = 'https://apis.data.go.kr/1613000/HWSPR02';
-  const paths = ['/rsdtRcritNtcList', '/ltRsdtRcritNtcList', ''];
+  const paths = ['/rsdtRcritNtcList', '/ltRsdtRcritNtcList']; // 임대, 분양 (2026-12-08 실제 호출로 확인)
   const items = [];
-  for (const p of paths) {
-    const q = new URLSearchParams({ serviceKey: KEY, numOfRows: '300', pageNo: '1', _type: 'json' });
+  for (const p of paths.slice(0, 2)) {
     let rows = [];
-    try { rows = findRows(await getJson(`${base}${p}?${q}`), (o) => o && (o.pblancNm || o.pblancId)); }
+    try {
+      for (let page = 1; page <= 5; page++) {
+        const q = new URLSearchParams({ serviceKey: KEY, numOfRows: '300', pageNo: String(page), _type: 'json' });
+        const r = findRows(await getJson(`${base}${p}?${q}`), (o) => o && (o.pblancNm || o.pblancId));
+        rows.push(...r);
+        if (r.length < 300) break;
+      }
+    }
     catch (e) { log.push(`마이홈 ${p || '/'}: 실패 ${e.message.slice(0, 80)}`); continue; }
     log.push(`마이홈 ${p || '/'}: ${rows.length}건`);
     for (const o of rows) items.push({
