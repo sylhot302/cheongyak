@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>오늘의 청약 · 관리자</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+body{margin:0;background:#eef0f6;color:#1b2030;font-family:'Pretendard Variable',system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:24px;margin:0 0 16px}
+h2{font-size:16px;margin:24px 0 8px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g div{background:#fff;border-radius:12px;padding:12px 14px}.g b{display:block;font-size:24px}.g span{font-size:12px;color:#6b7389}
+.box{background:#fff;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.7}
+.bar{display:flex;align-items:center;gap:8px;font-size:13px}.bar i{display:block;height:10px;background:#5f73a8;border-radius:5px}
+button{font:inherit;padding:10px 18px;border-radius:999px;border:1px solid #1b2030;background:#1b2030;color:#fff;cursor:pointer}
+.err{color:#b3261e}
+ol{margin:0;padding-left:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>오늘의 청약 · 관리자</h1>
+<div id="login"><button id="go">구글로 로그인</button><p id="msg" class="err"></p></div>
+<div id="dash" hidden>
+  <div class="g">
+    <div><b id="dev">-</b><span>전체 방문 기기</span></div>
+    <div><b id="td">-</b><span>오늘 방문</span></div>
+    <div><b id="clk">-</b><span>공고 클릭 합계</span></div>
+  </div>
+  <h2>최근 14일 방문 기기 수</h2><div class="box" id="days"></div>
+  <h2>많이 누른 공고</h2><div class="box"><ol id="top"></ol></div>
+  <h2>공고 자동 갱신 상태</h2><div class="box" id="feed"></div>
+</div>
+</main>
+<script type="module">
+import { firebaseConfig } from './firebase-config.js';
+const V = '10.12.2';
+const [{ initializeApp }, A, F] = await Promise.all([
+  import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`),
+  import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`),
+  import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`),
+]);
+const app = initializeApp(firebaseConfig);
+const auth = A.getAuth(app), db = F.getFirestore(app);
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+$('go').onclick = () => A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch((e) => $('msg').textContent = '로그인 실패: ' + e.code);
+A.onAuthStateChanged(auth, async (u) => {
+  if (!u) return;
+  try { await load(); $('login').hidden = true; $('dash').hidden = false; }
+  catch (e) { $('msg').textContent = '관리자 계정만 볼 수 있어요 (' + (e.code || e.message) + ')'; }
+});
+async function load() {
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const [dev, daily, clicks] = await Promise.all(['cheongyak_devices', 'cheongyak_daily', 'cheongyak_clicks'].map((c) => F.getDocs(F.collection(db, c))));
+  $('dev').textContent = dev.size;
+  const byDay = {};
+  daily.forEach((d) => { const k = d.data().day; byDay[k] = (byDay[k] || 0) + 1; });
+  $('td').textContent = byDay[today] || 0;
+  const days = [...Array(14)].map((_, i) => new Date(Date.now() + 9 * 3600e3 - i * 86400e3).toISOString().slice(0, 10)).reverse();
+  const mx = Math.max(1, ...days.map((d) => byDay[d] || 0));
+  $('days').innerHTML = days.map((d) => `<div class="bar"><span style="width:44px">${d.slice(5)}</span><i style="width:${Math.round((byDay[d] || 0) / mx * 70)}%"></i>${byDay[d] || 0}</div>`).join('');
+  const c = clicks.docs.map((d) => d.data()).sort((a, b) => (b.n || 0) - (a.n || 0));
+  $('clk').textContent = c.reduce((s, x) => s + (x.n || 0), 0);
+  $('top').innerHTML = c.slice(0, 15).map((x) => `<li>${esc(x.name)} <small>(${esc(x.src)})</small> · ${x.n}회</li>`).join('') || '<li>아직 없음</li>';
+  try {
+    const j = await (await fetch('data/notices.json?t=' + Date.now())).json();
+    $('feed').innerHTML = `마지막 갱신: ${esc(new Date(j.updated).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' }))} · 공고 ${j.items.length}건<br>` + (j.log || []).map(esc).join('<br>');
+  } catch (e) { $('feed').textContent = '갱신 기록을 못 읽었어요.'; }
+}
+</script>
+</body>
+</html>
