@@ -2,7 +2,9 @@
 // 깃허브 자동 실행(매일 아침)에서 돈다. 인증키는 깃허브 비밀값 DATA_GO_KR_KEY.
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 
-const KEY = (process.env.DATA_GO_KR_KEY || '').trim();
+// 인코딩된 키(%2B, %3D 등)를 넣어도 되게 한 번 풀어서 쓴다 (주소에 넣을 때 다시 인코딩됨).
+const RAW = (process.env.DATA_GO_KR_KEY || '').trim();
+const KEY = /%[0-9A-Fa-f]{2}/.test(RAW) ? decodeURIComponent(RAW) : RAW;
 const OUT = new URL('../data/notices.json', import.meta.url);
 const now = new Date(Date.now() + 9 * 3600e3); // 한국 시간
 const ymd = (d) => d.toISOString().slice(0, 10);
