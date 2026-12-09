@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T06:04:31.361Z",
- "today": "2026-12-08",
+ "updated": "2026-12-09T06:21:25.569Z",
+ "today": "2026-12-09",
  "ok": {
   "청약홈": true,
   "LH": true,
@@ -9,63 +9,13 @@
  "log": [
   "청약홈 APT: 55건",
   "청약홈 오피스텔·도시형: 10건",
-  "청약홈 무순위·잔여세대: 52건",
+  "청약홈 무순위·잔여세대: 54건",
   "청약홈 특별공급 태그: 54건",
-  "LH: 508건 중 주택 237건",
-  "마이홈 /rsdtRcritNtcList: 245건",
+  "LH: 507건 중 주택 238건",
+  "마이홈 /rsdtRcritNtcList: 257건",
   "마이홈 /ltRsdtRcritNtcList: 72건"
  ],
  "items": [
-  {
-   "id": "ah-2026950100-2026950100",
-   "src": "청약홈",
-   "name": "호반써밋 에디션 위례",
-   "region": "경기",
-   "kind": "임대",
-   "type": "오피스텔·도시형",
-   "posted": "2026-12-03",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "units": 576,
-   "addr": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
-   "tags": [],
-   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02"
-  },
-  {
-   "id": "ah-2026910308-2026910308",
-   "src": "청약홈",
-   "name": "화성 향남 롯데캐슬 시그니처",
-   "region": "경기",
-   "kind": "분양",
-   "type": "무순위·잔여세대",
-   "posted": "2026-12-02",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "units": 37,
-   "addr": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-   "tags": [],
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308"
-  },
-  {
-   "id": "lh-2015122300020963",
-   "src": "LH",
-   "name": "포항블루밸리 행복주택 입주자모집(3개월분 임대료 면제, 선착순 동호지정)",
-   "region": "경북",
-   "kind": "임대",
-   "type": "행복주택",
-   "status": "공고중",
-   "tags": [
-    "청년",
-    "신혼부부",
-    "고령자"
-   ],
-   "posted": "2026-10-28",
-   "start": "",
-   "end": "2026-12-08",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-  },
   {
    "id": "ah-2026000592-2026000592",
    "src": "청약홈",
@@ -265,13 +215,29 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309"
   },
   {
+   "id": "lh-2015122300021182",
+   "src": "LH",
+   "name": "[정정공고]충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
+   "region": "충북",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "접수중",
+   "tags": [],
+   "posted": "2026-12-08",
+   "start": "",
+   "end": "2026-12-09",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021182&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
    "id": "lh-2015122300021136",
    "src": "LH",
    "name": "충북지역본부[음성군] 든든전세주택 입주자 모집공고(분양전환형)",
    "region": "충북",
    "kind": "임대",
    "type": "매입임대",
-   "status": "접수중",
+   "status": "정정공고중",
    "tags": [],
    "posted": "2026-11-26",
    "start": "",
@@ -325,7 +291,7 @@
    "region": "전북",
    "kind": "임대",
    "type": "공공임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [],
    "posted": "2026-11-25",
    "start": "",
@@ -582,13 +548,62 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
   },
   {
+   "id": "mh-21654-0",
+   "src": "마이홈",
+   "inst": "부산도시공사",
+   "name": "2026년 2차 청년 매입임대주택 (예비)입주자 모집공고",
+   "region": "부산",
+   "kind": "임대",
+   "type": "부산도시공사 매입임대",
+   "status": "일반공고",
+   "tags": [
+    "청년"
+   ],
+   "posted": "2026-11-27",
+   "start": "2026-12-09",
+   "end": "2026-12-11",
+   "units": null,
+   "addr": "",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21654"
+  },
+  {
+   "id": "ah-2026910321-2026910321",
+   "src": "청약홈",
+   "name": "청라 아크원 푸르지오",
+   "region": "인천",
+   "kind": "분양",
+   "type": "무순위·잔여세대",
+   "posted": "2026-12-08",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "units": 324,
+   "addr": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+   "tags": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321"
+  },
+  {
+   "id": "ah-2026910320-2026910320",
+   "src": "청약홈",
+   "name": "평택 고덕 우미 린 더 프리미어",
+   "region": "경기",
+   "kind": "분양",
+   "type": "무순위·잔여세대",
+   "posted": "2026-12-08",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "units": 5,
+   "addr": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+   "tags": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320"
+  },
+  {
    "id": "lh-2015122300021135",
    "src": "LH",
    "name": "[정정공고][정정공고]대전광역시 유성구 국민임대 예비입주자모집공고(2026.11.16)",
    "region": "대전",
    "kind": "임대",
    "type": "국민임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [],
    "posted": "2026-11-25",
    "start": "",
@@ -717,24 +732,6 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
-   "id": "lh-2015122300021163",
-   "src": "LH",
-   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-   "region": "서울",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "공고중",
-   "tags": [
-    "청년"
-   ],
-   "posted": "2026-12-03",
-   "start": "",
-   "end": "2026-12-16",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
    "id": "lh-2015122300021157",
    "src": "LH",
    "name": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
@@ -771,6 +768,24 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "id": "lh-2015122300021163",
+   "src": "LH",
+   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+   "region": "서울",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [
+    "청년"
+   ],
+   "posted": "2026-12-03",
+   "start": "",
+   "end": "2026-12-16",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021162",
@@ -1074,6 +1089,22 @@
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=20571&houseSn=1"
   },
   {
+   "id": "lh-2015122300021184",
+   "src": "LH",
+   "name": "김제하동 국민임대주택 모집공고",
+   "region": "전북",
+   "kind": "임대",
+   "type": "국민임대",
+   "status": "공고중",
+   "tags": [],
+   "posted": "2026-12-09",
+   "start": "",
+   "end": "2026-12-23",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021184&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+  },
+  {
    "id": "lh-2015122300021179",
    "src": "LH",
    "name": "익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고",
@@ -1244,6 +1275,25 @@
    "units": null,
    "addr": "경상북도 영천시 충효로 39 ",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1456&houseSn=1"
+  },
+  {
+   "id": "lh-2015122300021181",
+   "src": "LH",
+   "name": "영암남풍 고령자복지주택(영구임대) 소득기준완화 예비입주자 모집",
+   "region": "광주",
+   "kind": "임대",
+   "type": "영구임대",
+   "status": "공고중",
+   "tags": [
+    "고령자",
+    "저소득"
+   ],
+   "posted": "2026-12-09",
+   "start": "",
+   "end": "2026-12-30",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021181&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
   },
   {
    "id": "lh-2015122300021167",
@@ -1951,6 +2001,27 @@
    "units": null,
    "addr": "충청남도 아산시 배방읍 장재리 1348 ",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1413&houseSn=1"
+  },
+  {
+   "id": "mh-21653-1",
+   "src": "마이홈",
+   "inst": "전북개발공사",
+   "name": "2026년 군산금광 행복주택 입주자격완화 예비입주자 수시모집 공고",
+   "region": "전북",
+   "kind": "임대",
+   "type": "전북개발공사 행복주택",
+   "status": "일반공고",
+   "tags": [
+    "청년",
+    "신혼부부",
+    "고령자"
+   ],
+   "posted": "2026-12-07",
+   "start": "2026-12-07",
+   "end": "2027-05-31",
+   "units": null,
+   "addr": "전북특별자치도 군산시 오룡재길 22 ",
+   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21653&houseSn=1"
   },
   {
    "id": "mh-1464-1",
