@@ -1,90 +1,21 @@
 {
- "updated": "2026-12-11T11:22:18.441Z",
- "today": "2026-12-11",
+ "updated": "2026-12-12T11:40:48.201Z",
+ "today": "2026-12-12",
  "ok": {
   "청약홈": true,
   "LH": true,
   "마이홈": true
  },
  "log": [
-  "청약홈 APT: 55건",
+  "청약홈 APT: 61건",
   "청약홈 오피스텔·도시형: 10건",
   "청약홈 무순위·잔여세대: 55건",
-  "청약홈 특별공급 태그: 54건",
+  "청약홈 특별공급 태그: 59건",
   "LH: 544건 중 주택 249건",
-  "마이홈 /rsdtRcritNtcList: 268건",
+  "마이홈 /rsdtRcritNtcList: 243건",
   "마이홈 /ltRsdtRcritNtcList: 72건"
  ],
  "items": [
-  {
-   "id": "lh-2015122300021127",
-   "src": "LH",
-   "name": "[광주전남지역본부] 고령자 매입임대주택 예비입주자 모집",
-   "region": "광주",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "접수중",
-   "tags": [
-    "고령자"
-   ],
-   "posted": "2026-11-26",
-   "start": "",
-   "end": "2026-12-11",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021127&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021126",
-   "src": "LH",
-   "name": "[전남광주통합특별시] 일반 매입임대주택 예비입주자 모집 공고",
-   "region": "광주",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "접수중",
-   "tags": [],
-   "posted": "2026-11-26",
-   "start": "",
-   "end": "2026-12-11",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021126&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021132",
-   "src": "LH",
-   "name": "충북혁신클러스터 통합공공임대(일자리연계형 지원주택)",
-   "region": "충북",
-   "kind": "임대",
-   "type": "통합공공임대",
-   "status": "접수마감",
-   "tags": [],
-   "posted": "2026-11-25",
-   "start": "",
-   "end": "2026-12-11",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021132&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
-  },
-  {
-   "id": "mh-21654-0",
-   "src": "마이홈",
-   "inst": "부산도시공사",
-   "name": "2026년 2차 청년 매입임대주택 (예비)입주자 모집공고",
-   "region": "부산",
-   "kind": "임대",
-   "type": "부산도시공사 매입임대",
-   "status": "일반공고",
-   "tags": [
-    "청년"
-   ],
-   "posted": "2026-11-27",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "units": null,
-   "addr": "",
-   "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=21654"
-  },
   {
    "id": "ah-2026910315-2026910315",
    "src": "청약홈",
@@ -277,6 +208,21 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
   },
   {
+   "id": "ah-2026910317-2026910317",
+   "src": "청약홈",
+   "name": "형곡 센트럴 아테라",
+   "region": "경북",
+   "kind": "분양",
+   "type": "무순위·잔여세대",
+   "posted": "2026-12-11",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "units": 72,
+   "addr": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+   "tags": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317"
+  },
+  {
    "id": "lh-2015122300021201",
    "src": "LH",
    "name": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
@@ -327,24 +273,6 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
-   "id": "lh-2015122300021163",
-   "src": "LH",
-   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-   "region": "서울",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "공고중",
-   "tags": [
-    "청년"
-   ],
-   "posted": "2026-12-03",
-   "start": "",
-   "end": "2026-12-16",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
    "id": "lh-2015122300021157",
    "src": "LH",
    "name": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
@@ -381,6 +309,24 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "id": "lh-2015122300021163",
+   "src": "LH",
+   "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+   "region": "서울",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [
+    "청년"
+   ],
+   "posted": "2026-12-03",
+   "start": "",
+   "end": "2026-12-16",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021162",
@@ -596,22 +542,6 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
   },
   {
-   "id": "lh-0000061221",
-   "src": "LH",
-   "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
-   "region": "경기",
-   "kind": "분양",
-   "type": "분양주택",
-   "status": "공고중",
-   "tags": [],
-   "posted": "2026-12-04",
-   "start": "",
-   "end": "2026-12-18",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-  },
-  {
    "id": "lh-0000061222",
    "src": "LH",
    "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
@@ -626,6 +556,22 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "id": "lh-0000061221",
+   "src": "LH",
+   "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+   "region": "경기",
+   "kind": "분양",
+   "type": "분양주택",
+   "status": "공고중",
+   "tags": [],
+   "posted": "2026-12-04",
+   "start": "",
+   "end": "2026-12-18",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "id": "lh-2015122300021165",
@@ -645,6 +591,21 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+  },
+  {
+   "id": "ah-2026000635-2026000635",
+   "src": "청약홈",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "units": 3,
+   "addr": "경기도 시흥시 은행동 289-31번지 일원",
+   "tags": [],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
   },
   {
    "id": "lh-2015122300021166",
@@ -698,6 +659,111 @@
    "units": null,
    "addr": "경상북도 포항시 남구 동해면 블루동로2길 25 ",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectRsdtRcritNtcDetailView.do?pblancId=20571&houseSn=1"
+  },
+  {
+   "id": "ah-2026000629-2026000629",
+   "src": "청약홈",
+   "name": "힐스테이트 울산역리버포레",
+   "region": "울산",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 436,
+   "addr": "울산광역시 울주군 삼남읍 신화리 1625번지 일원",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629"
+  },
+  {
+   "id": "ah-2026000624-2026000624",
+   "src": "청약홈",
+   "name": "e편한세상 센텀 리버루체",
+   "region": "부산",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 259,
+   "addr": "부산광역시 해운대구 반여동 668-1번지 일원",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624"
+  },
+  {
+   "id": "ah-2026000609-2026000609",
+   "src": "청약홈",
+   "name": "대신 해모로 클래시움",
+   "region": "부산",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 258,
+   "addr": "부산광역시 서구 서대신동3가 662번지 일원",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609"
+  },
+  {
+   "id": "ah-2026000606-2026000606",
+   "src": "청약홈",
+   "name": "양정엘리온",
+   "region": "부산",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 70,
+   "addr": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606"
+  },
+  {
+   "id": "ah-2026000447-2026000447",
+   "src": "청약홈",
+   "name": "더루나스535",
+   "region": "광주",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "units": 173,
+   "addr": "전남광주통합특별시 북구 용두동 296-1 번지 일원",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447"
   },
   {
    "id": "lh-2015122300021192",
@@ -860,22 +926,6 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021116&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
   },
   {
-   "id": "lh-2015122300021086",
-   "src": "LH",
-   "name": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
-   "region": "서울",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "공고중",
-   "tags": [],
-   "posted": "2026-11-24",
-   "start": "",
-   "end": "2026-12-23",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
    "id": "lh-2015122300021105",
    "src": "LH",
    "name": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
@@ -892,6 +942,22 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "id": "lh-2015122300021086",
+   "src": "LH",
+   "name": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
+   "region": "서울",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [],
+   "posted": "2026-11-24",
+   "start": "",
+   "end": "2026-12-23",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021006",
@@ -959,6 +1025,27 @@
    "units": null,
    "addr": "부산광역시 부산진구 초연로 11 ",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1446&houseSn=1"
+  },
+  {
+   "id": "ah-2026000610-2026000610",
+   "src": "청약홈",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "kind": "분양",
+   "type": "민영",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "units": 140,
+   "addr": "경기도 성남시 중원구 금광동 4071번지 일원",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
   },
   {
    "id": "mh-1460-1",
@@ -1555,6 +1642,27 @@
    "units": null,
    "addr": "전북특별자치도 전주시 덕진구 인교5길 17 ",
    "url": "https://www.myhome.go.kr/hws/portal/sch/selectLttotHouseDetailView.do?pblancId=1120&houseSn=11"
+  },
+  {
+   "id": "ah-2026000644-2026000644",
+   "src": "청약홈",
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "region": "경기",
+   "kind": "분양",
+   "type": "국민",
+   "posted": "2026-12-11",
+   "start": "2026-12-21",
+   "end": "2027-01-05",
+   "units": 301,
+   "addr": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+   "tags": [
+    "생애최초",
+    "다자녀",
+    "신생아",
+    "신혼부부",
+    "노부모"
+   ],
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
   },
   {
    "id": "lh-0000061220",
