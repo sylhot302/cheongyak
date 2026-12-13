@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T11:40:48.201Z",
- "today": "2026-12-12",
+ "updated": "2026-12-13T09:25:23.995Z",
+ "today": "2026-12-13",
  "ok": {
   "청약홈": true,
   "LH": true,
@@ -9,9 +9,9 @@
  "log": [
   "청약홈 APT: 61건",
   "청약홈 오피스텔·도시형: 10건",
-  "청약홈 무순위·잔여세대: 55건",
+  "청약홈 무순위·잔여세대: 53건",
   "청약홈 특별공급 태그: 59건",
-  "LH: 544건 중 주택 249건",
+  "LH: 522건 중 주택 246건",
   "마이홈 /rsdtRcritNtcList: 243건",
   "마이홈 /ltRsdtRcritNtcList: 72건"
  ],
@@ -542,22 +542,6 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
   },
   {
-   "id": "lh-0000061222",
-   "src": "LH",
-   "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
-   "region": "경기",
-   "kind": "분양",
-   "type": "분양주택",
-   "status": "공고중",
-   "tags": [],
-   "posted": "2026-12-04",
-   "start": "",
-   "end": "2026-12-18",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-  },
-  {
    "id": "lh-0000061221",
    "src": "LH",
    "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
@@ -572,6 +556,22 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+  },
+  {
+   "id": "lh-0000061222",
+   "src": "LH",
+   "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+   "region": "경기",
+   "kind": "분양",
+   "type": "분양주택",
+   "status": "공고중",
+   "tags": [],
+   "posted": "2026-12-04",
+   "start": "",
+   "end": "2026-12-18",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
   },
   {
    "id": "lh-2015122300021165",
