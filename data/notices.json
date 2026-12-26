@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T02:05:37.366Z",
- "today": "2026-12-25",
+ "updated": "2026-12-26T01:59:31.157Z",
+ "today": "2026-12-26",
  "ok": {
   "청약홈": true,
   "LH": true,
@@ -9,7 +9,7 @@
  "log": [
   "청약홈 APT: 61건",
   "청약홈 오피스텔·도시형: 9건",
-  "청약홈 무순위·잔여세대: 47건",
+  "청약홈 무순위·잔여세대: 46건",
   "청약홈 특별공급 태그: 58건",
   "LH: 512건 중 주택 249건",
   "마이홈 /rsdtRcritNtcList: 205건",
@@ -455,24 +455,6 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
   },
   {
-   "id": "lh-2015122300021221",
-   "src": "LH",
-   "name": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
-   "region": "경남",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "공고중",
-   "tags": [
-    "청년"
-   ],
-   "posted": "2026-12-17",
-   "start": "",
-   "end": "2026-12-30",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
    "id": "lh-2015122300021218",
    "src": "LH",
    "name": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅱ(전세형) 예비입주자 모집공고",
@@ -509,6 +491,24 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
+   "id": "lh-2015122300021221",
+   "src": "LH",
+   "name": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
+   "region": "경남",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [
+    "청년"
+   ],
+   "posted": "2026-12-17",
+   "start": "",
+   "end": "2026-12-30",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021221&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021216",
@@ -1427,6 +1427,24 @@
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021225&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
+   "id": "lh-2015122300021203",
+   "src": "LH",
+   "name": "[광주전남지역본부] 청년 매입임대주택 예비입주자 모집공고",
+   "region": "광주",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [
+    "청년"
+   ],
+   "posted": "2026-12-24",
+   "start": "",
+   "end": "2027-01-06",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021203&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
+  },
+  {
    "id": "lh-2015122300021207",
    "src": "LH",
    "name": "[광주전남지역본부] 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
@@ -1463,24 +1481,6 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021206&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021203",
-   "src": "LH",
-   "name": "[광주전남지역본부] 청년 매입임대주택 예비입주자 모집공고",
-   "region": "광주",
-   "kind": "임대",
-   "type": "매입임대",
-   "status": "공고중",
-   "tags": [
-    "청년"
-   ],
-   "posted": "2026-12-24",
-   "start": "",
-   "end": "2027-01-06",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021203&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021237",
