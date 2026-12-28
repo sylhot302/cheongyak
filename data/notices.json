@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27T01:09:23.593Z",
- "today": "2026-12-27",
+ "updated": "2026-12-28T01:55:02.053Z",
+ "today": "2026-12-28",
  "ok": {
   "청약홈": true,
   "LH": true,
   "마이홈": true
  },
  "log": [
-  "청약홈 APT: 61건",
-  "청약홈 오피스텔·도시형: 9건",
-  "청약홈 무순위·잔여세대: 42건",
-  "청약홈 특별공급 태그: 58건",
-  "LH: 495건 중 주택 246건",
+  "청약홈 APT: 59건",
+  "청약홈 오피스텔·도시형: 8건",
+  "청약홈 무순위·잔여세대: 41건",
+  "청약홈 특별공급 태그: 56건",
+  "LH: 479건 중 주택 234건",
   "마이홈 /rsdtRcritNtcList: 205건",
   "마이홈 /ltRsdtRcritNtcList: 67건"
  ],
@@ -114,7 +114,7 @@
    "region": "경남",
    "kind": "분양",
    "type": "행복주택(신혼희망)",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아",
@@ -135,7 +135,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "행복주택",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년",
     "신혼부부",
@@ -155,7 +155,7 @@
    "region": "광주",
    "kind": "분양",
    "type": "행복주택(신혼희망)",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아",
@@ -176,7 +176,7 @@
    "region": "광주",
    "kind": "임대",
    "type": "행복주택",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년",
     "신혼부부",
@@ -358,7 +358,7 @@
    "region": "경기",
    "kind": "분양",
    "type": "분양주택",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [],
    "posted": "2026-12-22",
    "start": "",
@@ -374,7 +374,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아"
@@ -409,7 +409,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "행복주택",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년",
     "신혼부부",
@@ -461,7 +461,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년"
    ],
@@ -479,7 +479,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아"
@@ -517,7 +517,7 @@
    "region": "경남",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년"
    ],
@@ -535,7 +535,7 @@
    "region": "경기",
    "kind": "분양",
    "type": "행복주택(신혼희망)",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아",
@@ -596,7 +596,7 @@
    "region": "충북",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "청년"
    ],
@@ -614,7 +614,7 @@
    "region": "충북",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아"
@@ -633,7 +633,7 @@
    "region": "충북",
    "kind": "임대",
    "type": "매입임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "신혼부부",
     "신생아"
@@ -672,7 +672,7 @@
    "region": "광주",
    "kind": "임대",
    "type": "영구임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [
     "고령자",
     "저소득"
@@ -800,7 +800,7 @@
    "region": "충북",
    "kind": "임대",
    "type": "통합공공임대",
-   "status": "공고중",
+   "status": "접수중",
    "tags": [],
    "posted": "2026-12-10",
    "start": "",
@@ -1758,6 +1758,22 @@
     "노부모"
    ],
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534"
+  },
+  {
+   "id": "lh-2015122300021241",
+   "src": "LH",
+   "name": "강원인제 통합공공임대주택 입주자 모집",
+   "region": "강원",
+   "kind": "임대",
+   "type": "통합공공임대",
+   "status": "공고중",
+   "tags": [],
+   "posted": "2026-12-28",
+   "start": "",
+   "end": "2027-01-22",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021241&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
   },
   {
    "id": "lh-2015122300021170",
