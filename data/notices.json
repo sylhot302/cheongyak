@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T04:06:31.045Z",
- "today": "2026-12-29",
+ "updated": "2026-12-30T02:23:20.308Z",
+ "today": "2026-12-30",
  "ok": {
   "청약홈": true,
   "LH": true,
@@ -11,93 +11,11 @@
   "청약홈 오피스텔·도시형: 8건",
   "청약홈 무순위·잔여세대: 42건",
   "청약홈 특별공급 태그: 51건",
-  "LH: 463건 중 주택 226건",
-  "마이홈 /rsdtRcritNtcList: 207건",
+  "LH: 458건 중 주택 223건",
+  "마이홈 /rsdtRcritNtcList: 200건",
   "마이홈 /ltRsdtRcritNtcList: 67건"
  ],
  "items": [
-  {
-   "id": "lh-2015122300021220",
-   "src": "LH",
-   "name": "양산시 사송A1 및 사송A2 예비입주자 모집공고(2026.12.15.공고)",
-   "region": "경남",
-   "kind": "분양",
-   "type": "행복주택(신혼희망)",
-   "status": "접수중",
-   "tags": [
-    "신혼부부",
-    "신생아",
-    "청년",
-    "고령자"
-   ],
-   "posted": "2026-12-15",
-   "start": "",
-   "end": "2026-12-29",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021220&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021219",
-   "src": "LH",
-   "name": "양산시 행복주택 입주자격완화 예비입주자 모집공고(2026.12.15.공고)",
-   "region": "경남",
-   "kind": "임대",
-   "type": "행복주택",
-   "status": "접수중",
-   "tags": [
-    "청년",
-    "신혼부부",
-    "고령자"
-   ],
-   "posted": "2026-12-15",
-   "start": "",
-   "end": "2026-12-29",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021219&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021200",
-   "src": "LH",
-   "name": "광주선운2 신혼희망타운 A-1블록 행복주택(주거약자용) 입주자격완화 예비입주자 모집",
-   "region": "광주",
-   "kind": "분양",
-   "type": "행복주택(신혼희망)",
-   "status": "접수중",
-   "tags": [
-    "신혼부부",
-    "신생아",
-    "청년",
-    "고령자"
-   ],
-   "posted": "2026-12-15",
-   "start": "",
-   "end": "2026-12-29",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021200&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026"
-  },
-  {
-   "id": "lh-2015122300021199",
-   "src": "LH",
-   "name": "광주하남·우산·영광단주 행복주택 입주자격완화 예비입주자 모집",
-   "region": "광주",
-   "kind": "임대",
-   "type": "행복주택",
-   "status": "접수중",
-   "tags": [
-    "청년",
-    "신혼부부",
-    "고령자"
-   ],
-   "posted": "2026-12-15",
-   "start": "",
-   "end": "2026-12-29",
-   "units": null,
-   "addr": "",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021199&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
-  },
   {
    "id": "ah-2026000648-2026000648",
    "src": "청약홈",
@@ -1694,6 +1612,24 @@
    "units": null,
    "addr": "",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+  },
+  {
+   "id": "lh-2015122300021253",
+   "src": "LH",
+   "name": "경남 함양군 서하면 다자녀 매입임대주택 예비입주자 모집공고",
+   "region": "경남",
+   "kind": "임대",
+   "type": "매입임대",
+   "status": "공고중",
+   "tags": [
+    "다자녀"
+   ],
+   "posted": "2026-12-30",
+   "start": "",
+   "end": "2027-01-15",
+   "units": null,
+   "addr": "",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021253&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026"
   },
   {
    "id": "lh-2015122300021159",
